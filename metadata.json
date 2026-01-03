@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Baate - Integrated Campus Hub",
+  "description": "A comprehensive social and academic collaboration platform for university students, featuring verified institutional access, real-time collaboration tools, AI tutoring, and campus networking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
